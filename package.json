@@ -1,0 +1,11 @@
+{
+  "name": "gha-snapshot-fixture",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo GHA_BRANCH_PACKAGE_OK"
+  },
+  "devDependencies": {
+    "vite": "^7.1.0"
+  }
+}
